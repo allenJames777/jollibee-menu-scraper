@@ -1,0 +1,8 @@
+node_modules/
+*.png
+*.jpg
+*.jpeg
+jollibee-menu.json
+jollibee-menu.csv
+.DS_Store
+*.log

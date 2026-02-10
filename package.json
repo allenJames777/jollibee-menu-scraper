@@ -1,0 +1,17 @@
+{
+  "name": "jollibee-menu-scraper",
+  "version": "1.0.0",
+  "description": "Web scraper for Jollibee menu and pricing information",
+  "main": "scraper.js",
+  "type": "module",
+  "scripts": {
+    "start": "node scraper.js",
+    "scrape": "node scraper.js"
+  },
+  "keywords": ["jollibee", "scraper", "menu", "puppeteer"],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "puppeteer": "^22.0.0"
+  }
+}
